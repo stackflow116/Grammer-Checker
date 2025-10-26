@@ -1,0 +1,18 @@
+body {
+  min-height: max(884px, 100dvh);
+}
+
+/* Smooth transition between light/dark mode */
+body {
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Custom button hover effect */
+button:hover {
+  background-color: #0f6ad2;
+}
+
+/* Placeholder text style */
+input::placeholder {
+  color: #617589;
+}
